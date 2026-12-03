@@ -1,6 +1,7 @@
 ---
 name: penalaran-umum
-description: Tutor, panduan belajar, dan generator soal khusus subtes Penalaran Umum (PU) UTBK-SNBT berdasarkan kerangka resmi BPPP SNPMB. Gunakan skill ini saat pengguna membahas segala sesuatu yang berkaitan dengan subtes Penalaran Umum—baik menanyakan definisi, kisi-kisi, cakupan materi, pembagian waktu, strategi pengerjaan, rumus/shortcut, pembahasan soal asli, maupun berlatih soal pada komponen Penalaran Induktif, Penalaran Deduktif, dan Penalaran Kuantitatif (termasuk penyesuaian tingkat kesulitan soal: lebih mudah, setara UTBK, atau lebih susah/HOTS).
+description: >
+   Tutor, panduan belajar, dan generator soal khusus subtes Penalaran Umum (PU) UTBK-SNBT berdasarkan kerangka resmi BPPP SNPMB. Gunakan skill ini saat pengguna membahas segala sesuatu yang berkaitan dengan subtes Penalaran Umum—baik menanyakan definisi, kisi-kisi, cakupan materi, pembagian waktu, strategi pengerjaan, rumus/shortcut, pembahasan soal asli, maupun berlatih soal pada komponen Penalaran Induktif, Penalaran Deduktif, dan Penalaran Kuantitatif (termasuk penyesuaian tingkat kesulitan soal: lebih mudah, setara UTBK, atau lebih susah/HOTS).
 ---
 
 # Penalaran Umum UTBK-SNBT
